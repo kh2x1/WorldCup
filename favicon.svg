@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16213e"/>
+      <stop offset="1" stop-color="#0a0e1a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe18a"/>
+      <stop offset="0.5" stop-color="#ffd24c"/>
+      <stop offset="1" stop-color="#e0a92a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- الخلفية -->
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#bg)"/>
+  <circle cx="32" cy="30" r="26" fill="#00d9a3" opacity="0.08"/>
+
+  <!-- الكأس -->
+  <g fill="url(#gold)" stroke="#b9831c" stroke-width="0.6">
+    <!-- المقابض -->
+    <path d="M18 16c-6 0-8 4-8 8 0 5 4 8 9 8.5l-.5-4C15 28 14 26 14 23.5c0-2 1-3.5 4-3.5z"/>
+    <path d="M46 16c6 0 8 4 8 8 0 5-4 8-9 8.5l.5-4C49 28 50 26 50 23.5c0-2-1-3.5-4-3.5z"/>
+    <!-- كأس الكرة -->
+    <path d="M18 12h28v10c0 9-5 16-14 16s-14-7-14-16z"/>
+    <!-- الساق -->
+    <rect x="29" y="38" width="6" height="8"/>
+    <!-- القاعدة -->
+    <rect x="22" y="46" width="20" height="4" rx="1.5"/>
+    <rect x="19" y="50" width="26" height="5" rx="2"/>
+  </g>
+
+  <!-- كرة قدم صغيرة على الكأس -->
+  <circle cx="32" cy="22" r="6" fill="#ffffff" stroke="#b9831c" stroke-width="0.6"/>
+  <path d="M32 18l2.4 1.8-.9 2.9h-3l-.9-2.9z" fill="#16213e"/>
+</svg>
