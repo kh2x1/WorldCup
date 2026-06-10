@@ -167,6 +167,10 @@
     document.getElementById("tzLine").textContent = "منطقتك الزمنية: " + tz;
   } catch (e) {}
 
+  // سنة الحقوق تلقائياً
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
   render();
   setInterval(tick, 1000);
 })();
