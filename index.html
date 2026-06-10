@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كأس العالم 2026 — جدول المباريات والعد التنازلي</title>
+  <meta name="description" content="جميع مواعيد مباريات كأس العالم 2026 مع عدّاد تنازلي حيّ لكل مباراة بتوقيتك المحلي." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <span class="trophy">🏆</span>
+        <div>
+          <h1>كأس العالم 2026</h1>
+          <p class="subtitle">جدول المباريات مع عدّ تنازلي حيّ — بتوقيتك المحلي</p>
+        </div>
+      </div>
+
+      <div class="next-match-box" id="nextMatchBox" hidden>
+        <span class="next-label">المباراة القادمة</span>
+        <div class="next-teams" id="nextTeams"></div>
+        <div class="next-countdown" id="nextCountdown"></div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toolbar">
+    <div class="container toolbar-inner">
+      <input type="search" id="searchInput" placeholder="ابحث عن منتخب أو مدينة أو مجموعة…" aria-label="بحث" />
+      <div class="filters" id="stageFilters" role="tablist"></div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="matchesContainer"></div>
+    <p id="emptyState" class="empty-state" hidden>لا توجد مباريات مطابقة لبحثك.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>المواعيد تُعرض تلقائياً بتوقيتك المحلي. البيانات للأغراض الإرشادية وقد تتغير.</p>
+      <p class="tz" id="tzLine"></p>
+    </div>
+  </footer>
+
+  <script src="matches.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
